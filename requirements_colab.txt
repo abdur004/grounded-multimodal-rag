@@ -1,0 +1,31 @@
+# Grounded Multimodal RAG — Pinned Colab-Compatible Dependencies
+# Target hardware: Google Colab Free Tier (Tesla T4, ~15 GB VRAM, Ubuntu Noble / Python 3.12+)
+# Designed to work WITH Colab's preinstalled torch, transformers 5.x, datasets, numpy, and Pillow.
+# Install Tesseract system binary in Colab first:
+#   !apt-get install -y -qq tesseract-ocr
+
+# Core ML / Quantization (matches colpali-engine 0.3.18+ requirements)
+transformers>=5.3.0,<6.0.0
+accelerate>=1.2.0,<2.0.0
+bitsandbytes>=0.45.0
+peft>=0.18.0,<0.21.0
+
+# Visual Retrieval (ColSmolVLM / ColPali) & VLM Utilities
+colpali-engine>=0.3.18,<0.4.0
+qwen-vl-utils>=0.0.8
+
+# Baseline A: OCR + Text Retrieval (BM25 + Dense FAISS)
+pytesseract>=0.3.13
+sentence-transformers>=3.3.0,<6.0.0
+faiss-cpu>=1.9.0
+rank-bm25>=0.2.2
+
+# Datasets, Data Handling & Visualization
+datasets>=3.0.0,<6.0.0
+huggingface_hub>=0.26.0
+Pillow>=10.0.0
+numpy>=1.26.0
+pandas>=2.0.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
+scipy>=1.11.0
