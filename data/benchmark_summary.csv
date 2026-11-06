@@ -1,0 +1,4 @@
+Pipeline,Recall@1,Recall@3,MRR@3,Exact Match,Token F1,ANLS,Citation Acc,In-Context Cite Rate,JSON Valid Rate,Avg Retr Lat (s),Avg Gen Lat (s),Avg Total Lat (s),Retr Peak VRAM (GB),Gen Peak VRAM (GB),Max Peak VRAM (GB)
+Baseline A (OCR + Text RAG),0.4240,0.5600,0.4867,0.2080,0.2593,0.2540,0.3920,0.9760,0.9920,0.0118,2.4905,2.5023,0.2355,1.6233,1.6233
+Baseline B (Vision-Only + VLM),0.7160,0.8280,0.7647,0.4200,0.4840,0.4733,0.5480,0.8440,0.9920,0.1805,3.6509,3.8315,1.3396,2.0376,2.0376
+Method C (Hybrid RRF + Grounded VLM),0.5280,0.6520,0.5807,0.3160,0.3712,0.3503,0.4480,0.9480,0.9360,0.1925,6.3185,6.5110,1.3396,2.3219,2.3219
