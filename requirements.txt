@@ -1,0 +1,10 @@
+# Lightweight CPU dependencies for the Streamlit explorer (app.py)
+# Install with: pip install -r requirements.txt
+streamlit>=1.50.0
+plotly>=5.22.0
+pandas>=2.0.0
+numpy>=1.26.0
+Pillow>=10.0.0
+PyMuPDF>=1.24.0
+rank-bm25>=0.2.2
+requests>=2.31.0
