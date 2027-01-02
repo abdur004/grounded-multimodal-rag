@@ -121,6 +121,8 @@ Three concrete failure patterns stand out directly from the exported logs:
 
 ```text
 grounded-multimodal-rag/
+├── LICENSE                         # MIT license
+├── .gitattributes                  # Line-ending and binary file attributes
 ├── app.py                          # Streamlit explorer + PDF upload (CPU retrieval / optional VLM API)
 ├── demo_gradio_colab.ipynb         # Colab T4 Gradio app (ColSmol-256M + 4-bit Qwen2-VL-2B)
 ├── grounded_multimodal_rag.ipynb   # Reproducible benchmark notebook (NUM_SAMPLES=10 dry-run default)
@@ -157,3 +159,18 @@ Upload `demo_gradio_colab.ipynb` to Google Colab with a **T4 GPU**, run Cells 1-
 1. Upload `grounded_multimodal_rag.ipynb` to Google Colab and select **T4 GPU**.
 2. Run Sections 1-10 once with the default `NUM_SAMPLES = 10` to verify memory and dependencies (restart the session after Cell 3 if `peft`/`transformers` changes).
 3. In Section 2, set `NUM_SAMPLES = 250` and `USE_GOOGLE_DRIVE = True`, then run all cells. Outputs are written to `MyDrive/grounded_multimodal_rag/docvqa_n250_seed42/`.
+
+## References
+
+- Mathew, M., Karatzas, D., & Jawahar, C. V. (2021). *DocVQA: A Dataset for VQA on Document Images.* WACV 2021.
+- Biten, A. F., Tito, R., Mafla, A., Gómez, L., Rusiñol, M., Valveny, E., Jawahar, C. V., & Karatzas, D. (2019). *Scene Text Visual Question Answering.* ICCV 2019 (introduces ANLS).
+- Masry, A., Long, D. X., Tan, J. Q., Joty, S., & Hoque, E. (2022). *ChartQA: A Benchmark for Question Answering about Charts with Visual and Logical Reasoning.* Findings of ACL 2022.
+- Faysse, M., Sibille, H., Wu, T., Omrani, B., Viaud, G., Hudelot, C., & Colombo, P. (2024). *ColPali: Efficient Document Retrieval with Vision Language Models.* arXiv:2407.01449.
+- Wang, P., Bai, S., Tan, S., Wang, S., et al. (2024). *Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution.* arXiv:2409.12191.
+- Qwen Team (2024). *Qwen2.5 Technical Report.* arXiv:2412.15115.
+- Cormack, G. V., Clarke, C. L. A., & Büttcher, S. (2009). *Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods.* SIGIR 2009.
+- Robertson, S., & Zaragoza, H. (2009). *The Probabilistic Relevance Framework: BM25 and Beyond.* Foundations and Trends in Information Retrieval.
+
+## License
+
+Released under the [MIT License](LICENSE).
